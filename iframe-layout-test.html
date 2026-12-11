@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cofit iframe 預覽</title>
+<style>
+body{margin:0}iframe{display:block;width:100%;border:0}.intro{height:2600px}.cases{height:980px}
+@media(max-width:767px){.cases{height:820px}}
+</style>
+<iframe class="intro" src="team-preview-current.html?part=intro&amp;embed=1" scrolling="no" title="Cofit 首頁"></iframe>
+<iframe class="cases" src="team-preview-current.html?part=cases&amp;embed=1" scrolling="no" title="Cofit 案例分享"></iframe>
+<script>
+const intro = document.querySelector('.intro');
+intro.addEventListener('load', () => {
+  const doc = intro.contentDocument;
+  const section = doc.querySelector('.video-featured');
+  const fit = () => {
+    const height = Math.ceil(section.getBoundingClientRect().bottom);
+    if (height > 0) intro.style.height = height + 'px';
+  };
+  new ResizeObserver(fit).observe(doc.body);
+  doc.fonts.ready.then(fit);
+  window.addEventListener('resize', fit);
+  fit();
+});
+</script>
+</html>

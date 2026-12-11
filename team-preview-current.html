@@ -6,7 +6,7 @@
 <title>Cofit 控糖減重管理中心｜香港｜台港醫療聯手</title>
 <script>
 (function(){
-  if(location.pathname.endsWith('/team-preview-current.html')){
+  if(location.pathname.endsWith('/team-preview-current.html') && window.self === window.top){
     document.documentElement.dataset.preview = 'true';
   }
   var part = new URLSearchParams(location.search).get('part');
