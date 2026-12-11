@@ -461,19 +461,16 @@ footer{background:var(--FD);padding:56px 0 32px;text-align:center}
 }
 @media(min-width:601px){.float-book{display:none}}
 .hero-team .team-zoom{transform:none}
-.team-labels{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;padding:12px 20px;background:#edf5f1}
-html[data-part="intro"] .team-labels{display:grid!important}
-.team-labels > div{display:block;position:static;min-width:0;width:auto;max-width:none;box-shadow:none;padding:8px 12px}
-.team-labels .dr-name{font-size:clamp(12px,2vw,17px);overflow-wrap:anywhere}
-.team-labels .rd-zh{font-size:clamp(12px,2vw,15px)}
 @media(min-width:768px){
   .hero-team .team-zoom{width:94%;margin-left:9%}
-  .team-labels{padding-inline:max(20px, calc((100% - 620px)/2))}
+  .hero-team .hcard-dr{left:48%;right:auto;top:4%;min-width:0;padding:10px 14px}
+  .hero-team .hcard-dr .dr-name{font-size:clamp(14px,1.4vw,21px)}
+  .hero-team .hcard-rd{left:auto;right:10%;top:auto;bottom:16%}
 }
 @media(max-width:767px){
   .hero-team{height:auto}
-  .hero-team .team-zoom{width:145%;left:-14%;margin-bottom:0}
-  .team-labels{gap:8px;padding:8px 12px}
+  .hero-team .team-zoom{width:145%;left:-14%}
+  .hero-team .hcard-dr,.hero-team .hcard-rd{bottom:10px;max-width:46%;padding:6px 8px}
 }
 </style>
 </head>
@@ -529,9 +526,6 @@ html[data-part="intro"] .team-labels{display:grid!important}
       <img width="1400" height="649" data-src="./team-hero-three.png" fetchpriority="high" decoding="async" alt="宋晏仁醫生與兩位 Cofit 營養師">
     </div>
 
-  </div>
-</div>
-    <div class="team-labels page-slice slice-intro">
     <div class="hcard-dr">
       <div class="dr-univ">Ph.D., Cornell University Medical College, USA</div>
       <div class="dr-name">Dr. Yen–Jen Sung, MD, PhD</div>
@@ -542,7 +536,8 @@ html[data-part="intro"] .team-labels{display:grid!important}
       <div class="rd-zh">美國註冊營養師團隊</div>
       <div class="rd-en">U.S. Registered Dietitian</div>
     </div>
-    </div>
+  </div>
+</div>
 
 <!-- STAT STRIP -->
 <div class="stat-strip page-slice slice-intro">
